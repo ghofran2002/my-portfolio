@@ -1,0 +1,110 @@
+export const projects = [
+  {
+    id: "darimmo",
+    title: {
+      en: "DarImmo — Real Estate Management Platform",
+      fr: "DarImmo — Plateforme de gestion immobilière",
+    },
+    description: {
+      en: "A real estate management application that allows users to publish properties for sale or rent, search and filter listings, manage favorites, view locations on maps, and communicate with other users.",
+      fr: "Une application de gestion immobilière permettant aux utilisateurs de publier des biens à vendre ou à louer, rechercher et filtrer les annonces, gérer leurs favoris, consulter les localisations sur des cartes et communiquer entre eux.",
+    },
+    highlights: {
+      en: [
+        "Property listing creation for sale and rent",
+        "Advanced search and filtering",
+        "Favorites management",
+        "Map-based location viewing",
+        "User-to-user communication",
+      ],
+      fr: [
+        "Création d'annonces à vendre et à louer",
+        "Recherche et filtrage avancés",
+        "Gestion des favoris",
+        "Visualisation des localisations sur carte",
+        "Communication entre utilisateurs",
+      ],
+    },
+    tech: ["Flutter", "React Native", "Node.js", "Express.js", "MongoDB", "REST API"],
+    status: "completed",
+    image: "/images/darimmo.png",
+    gradient: "from-purple-600 via-fuchsia-600 to-pink-500",
+    github: "https://github.com/ghofran2002/DarImmo_backend",
+    githubLabel: "backendRepo",
+    hasBackendRepo: true,
+  },
+  {
+    id: "restoflow",
+    title: {
+      en: "RestoFlow — Restaurant Management System",
+      fr: "RestoFlow — Système de gestion de restaurant",
+    },
+    description: {
+      en: "A complete restaurant management solution with dedicated interfaces for administrators, restaurant owners, customers, and delivery drivers.",
+      fr: "Une solution complète de gestion de restaurant avec des interfaces dédiées pour les administrateurs, les propriétaires de restaurants, les clients et les livreurs.",
+    },
+    highlights: {
+      en: [
+        "Multi-role interfaces (admin, owner, customer, driver)",
+        "Order and delivery management",
+        "Restaurant and menu management",
+        "Role-based access",
+      ],
+      fr: [
+        "Interfaces multi-rôles (admin, propriétaire, client, livreur)",
+        "Gestion des commandes et livraisons",
+        "Gestion des restaurants et menus",
+        "Accès basé sur les rôles",
+      ],
+    },
+    tech: ["React.js", "Flutter", "Node.js", "Express.js", "MongoDB"],
+    status: "completed",
+    image: "/images/restoflow.png",
+    gradient: "from-orange-500 via-rose-500 to-pink-600",
+    github: null,
+    hasBackendRepo: false,
+  },
+  {
+    id: "docai",
+    title: {
+      en: "AI-Powered Document Management & Approval System",
+      fr: "Système intelligent de gestion et d'approbation de documents",
+    },
+    description: {
+      en: "An intelligent document management solution that reads incoming documents, extracts relevant information using OCR and AI, identifies business purposes, automates approval workflows, and updates ERP records.",
+      fr: "Une solution intelligente de gestion documentaire qui lit les documents entrants, extrait les informations pertinentes via OCR et IA, identifie les objectifs métier, automatise les workflows d'approbation et met à jour les données ERP.",
+    },
+    highlights: {
+      en: [
+        "OCR-based document reading and extraction",
+        "AI-driven business purpose identification",
+        "Automated approval workflows",
+        "Microservices architecture",
+        "ERP record updates",
+      ],
+      fr: [
+        "Lecture et extraction de documents via OCR",
+        "Identification des objectifs métier par IA",
+        "Workflows d'approbation automatisés",
+        "Architecture en microservices",
+        "Mise à jour des données ERP",
+      ],
+    },
+    tech: [
+      ".NET 10",
+      "ASP.NET Core",
+      "Microservices",
+      "Tesseract OCR",
+      "RabbitMQ",
+      "SQL Server",
+      "Redis",
+      "Ollama",
+      "MCP",
+    ],
+    status: "inProgress",
+    image: "/images/docai.png",
+    gradient: "from-cyan-500 via-blue-600 to-indigo-600",
+    github: null,
+    hasBackendRepo: false,
+  },
+]
